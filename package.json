@@ -1,11 +1,11 @@
 {
   "dependencies": {
-    "@hono/node-server": "1.14.1",
-    "hono": "4.7.7",
-    "openai": "4.96.0",
+    "@hono/node-server": "2.1.6",
+    "hono": "4.13.28",
+    "openai": "7.82.1",
     "playwright": "1.52.0",
-    "sanitize-html": "2.16.0",
-    "zod": "3.24.3"
+    "sanitize-html": "2.18.2",
+    "zod": "4.6.7"
   },
   "author": {
     "name": "Luc Gagan",
@@ -49,9 +49,9 @@
     "@playwright/test": "1.52.0",
     "@types/node": "20.17.30",
     "@types/sanitize-html": "2.15.0",
-    "knip": "5.50.5",
+    "knip": "5.88.1",
     "prettier": "3.5.3",
-    "semantic-release": "24.2.3",
+    "semantic-release": "25.0.9",
     "tsx": "4.19.3",
     "typescript": "5.8.3"
   },
